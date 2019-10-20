@@ -1,11 +1,11 @@
-```
-Copy the repos from DVD1 and DVD2 to a local diretory:
 
+### Copy the repos from DVD1 and DVD2 to a local diretory:
+```
 cp -r /media/dvd1/* /repo/centos/
 cp -r /media/dvd2/Packages* /repo/centos/
 ```
 
-###
+###  SAY SOMETHING
 ```
 Create the repo file:
 
@@ -32,7 +32,7 @@ gpgcheck=0
 enabled=1
 ```
 
-###
+### SAY SOMETHING
 
 ```
 createrepo --update /repo/centos/
