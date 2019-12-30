@@ -14,4 +14,5 @@ http://www.armadeus.org/wiki/index.php?title=Quartus_installation_on_Linux \
 https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/manual/quartus_unix.pdf \
 https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/manual/quartus_unix.pdf
 
-setup repos (See OS Configuration -> Configure YUM repos) https://github.com/alex-aleyan/OS-VirtualBox-RHEL6/wiki/yum-&-repos
+[Set up YUM repos (see yum & repos)](https://github.com/alex-aleyan/OS-VirtualBox-RHEL6/wiki/yum-&-repos)
+
