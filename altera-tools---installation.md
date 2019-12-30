@@ -21,7 +21,7 @@ https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/manual/
         1. create shared directory
     1. On windows side: 
         1. drop altera's __*.run__ files into shared directory.
-1. install __32-bit libs__ and utils using the __install_32bit_libs.sh__ :
+1. install __32-bit libs__ and utils using the __install_32bit_libs.sh__ before installing altera tools:
     ```
     #!/bin/bash
     
@@ -47,3 +47,44 @@ https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/manual/
     ```
 1. Install __Quartus__ and rest of altera tools prior installing the Monitor Program!
 1. To fix the ```/bin/bash``` error, run this command ```sed -i -e 's/\r$//' /opt/tools/intelFPGA_lite/16.1/quartus/bin/up_hps```
+1. Installing Monitor Program:
+    1. Download the tar ball ```intel_fpga_upds_setup.tar```
+    1. untar it using: ```tar -xvf 'intel_fpga_upds_setup.tar```
+    1. Read these files first:
+        1. ```intel_fpga_upds_setup/readme.txt```
+        1. ```intel_fpga_upds_setup/usb_blaster.txt```
+    1. Add these environment variables to your __bashrc__ (or /etc/profile or /etc/environemnt)
+
+          ```
+        export ALTERA_DIR="/opt/tools/intelFPGA_lite/16.1"
+        export MODELSIM="${ALTERA_DIR}/modelsim_ase/modelsim.ini"
+        export QSYS_ROOTDIR="${ALTERA_DIR}/quartus/sopc_builder/bin"
+        export SOPC_KIT_NIOS2="${ALTERA_DIR}/nios2eds"
+        export QUARTUS_ROOTDIR="${ALTERA_DIR}/quartus"
+        export QUARTUS_ROOT_DIR_OVERRIDE="$QUARTUS_ROOTDIR"
+        export MONITOR_PROGRAM="$ALTERA_DIR/University_Program/Monitor_Program/bin"
+        export EMBEDDED_SHELL="$ALTERA_DIR/embedded"
+        export DS5="$ALTERA_DIR/embedded/ds-5/bin"
+        
+        export PATH="$PATH:\
+                    $QUARTUS_ROOT_DIR_OVERRIDE/bin:\
+                    $ALTERA_DIR/modelsim_ase/bin:\
+                    $SOPC_KIT_NIOS2/bin:\
+                    $QSYS_ROOTDIR:\
+                    $MONITOR_PROGRAM:\
+                    $EMBEDDED_SHELL"
+        ```
+    1. Run the installer
+
+        ```
+        mkdir -p /opt/intel/intel_fpga_upds_setup/upds_installer_data
+        cp /media/sf_vm_shared_dir/intel_fpga_upds_setup.tar /opt/intel/intel_fpga_upds_setup/
+        cd /opt/intel/intel_fpga_upds_setup/
+        tar -xf intel_fpga_upds_setup.tar
+        cp /opt/intel/intel_fpga_upds_setup/upds_installer_data.tgz /opt/intel/intel_fpga_upds_setup/upds_installer_data
+        cd /opt/intel/intel_fpga_upds_setup/upds_installer_data
+        tar -xzf upds_installer_data.tgz
+        ```
+1. Installing Embedded Development Tools
+    1. Download ```SoCEDSSetup-16.1.0.196-linux.run```
+    1. Run ```SoCEDSSetup-16.1.0.196-linux.run```
