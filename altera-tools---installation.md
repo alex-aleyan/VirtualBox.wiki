@@ -1,0 +1,17 @@
+VirtualBix Links: \
+https://download.virtualbox.org/virtualbox/5.2.8/ \
+https://gist.github.com/larsar/1687725 \
+https://www.tutorialspoint.com/virtualization2.0/virtualization2.0_virtualbox.htm \
+https://www.virtualbox.org/manual/ \
+https://www.makeuseof.com/tag/how-to-use-virtualbox/
+
+Altera Tools Links: \
+https://fpgawiki.intel.com/wiki/Quartus_for_Linux \
+http://insights.sigasi.com/tech/installing-quartus-64-bit-linux-system.html \
+https://www.intel.com/content/www/us/en/programmable/support/support-resources/knowledge-base/solutions/rd05302012_638.html \
+http://www.dmi.unict.it/~scollo/slidy/sd-2018/sd_e01/tips/QuartusInstall.txt \
+http://www.armadeus.org/wiki/index.php?title=Quartus_installation_on_Linux \
+https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/manual/quartus_unix.pdf \
+https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/manual/quartus_unix.pdf
+
+setup repos (See OS Configuration -> Configure YUM repos)
