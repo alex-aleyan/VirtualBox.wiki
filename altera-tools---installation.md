@@ -46,3 +46,4 @@ https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/manual/
     yum install ${install_these_libs[@]}
     ```
 1. Install __Quartus__ and rest of altera tools prior installing the Monitor Program!
+1. To fix the ```/bin/bash``` error, run this command ```sed -i -e 's/\r$//' /opt/tools/intelFPGA_lite/16.1/quartus/bin/up_hps```
