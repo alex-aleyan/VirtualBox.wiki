@@ -26,7 +26,7 @@
     /dev/sr2 /media/dvd2 iso9600
     ```
 
-* Install this packages: ```yum install gcc kernel-devel```
+* Install this packages: ```yum install gcc make perl kernel-devel```
 * Install Guest Additions: ```/media/Vbox_Gas_5.2.8/VBoxLinuxAdditions.run```
 * Run ```mount -a``` command.
 * Run ```mount``` to confirm the shared directory was mounted:
