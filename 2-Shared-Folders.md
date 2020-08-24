@@ -26,6 +26,7 @@
     /dev/sr2 /media/dvd2 iso9600
     ```
 
+* Update your system: ```yum update```
 * Install this packages: ```yum install gcc make perl kernel-devel```
 * Install Guest Additions: ```/media/Vbox_Gas_5.2.8/VBoxLinuxAdditions.run```
 * Run ```mount -a``` command.
