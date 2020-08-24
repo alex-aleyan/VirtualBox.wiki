@@ -3,7 +3,7 @@
 ![](https://github.com/alex-aleyan/VirtualBox/blob/master/shared-dir-01.png)
 ![](https://github.com/alex-aleyan/VirtualBox/blob/master/shared-02.png)
 
-*  Add following line to fstab:
+*  Add following line to fstab (or simply do '''mkdir /media/cdrom; mount /dev/sr0 /media/cdrom```):
     
     ```
     [root@localhost ~]# vim /ets/fstab
